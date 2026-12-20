@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lumina logo">
+  <defs>
+    <linearGradient id="lumina-stem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF2E93"/>
+      <stop offset=".55" stop-color="#9B30FF"/>
+      <stop offset="1" stop-color="#6D28FF"/>
+    </linearGradient>
+    <linearGradient id="lumina-wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9B30FF"/>
+      <stop offset=".55" stop-color="#4F46FF"/>
+      <stop offset="1" stop-color="#00B7FF"/>
+    </linearGradient>
+    <radialGradient id="lumina-glow-pink" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF2E93" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FF2E93" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lumina-glow-blue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00B7FF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#00B7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <clipPath id="lumina-clip"><rect width="512" height="512" rx="116"/></clipPath>
+  <g clip-path="url(#lumina-clip)">
+  <rect width="512" height="512" rx="116" fill="#0B0B18" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="6"/>
+  <circle cx="410" cy="96" r="190" fill="url(#lumina-glow-pink)"/>
+  <circle cx="92" cy="430" r="200" fill="url(#lumina-glow-blue)"/>
+  <!-- L: stem of light -->
+  <rect x="142" y="112" width="58" height="246" rx="29" fill="url(#lumina-stem)"/>
+  <!-- L: foot as a neon wave -->
+  <path d="M142 358 C 202 322, 260 392, 342 338" fill="none" stroke="url(#lumina-wave)" stroke-width="58" stroke-linecap="round"/>
+  </g>
+</svg>

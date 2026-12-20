@@ -1,0 +1,7 @@
+config.php
+ai-config.php
+db-config.php
+*.sql
+assets/uploads/profiles/*
+!assets/uploads/profiles/.gitkeep
+!assets/uploads/profiles/index.html
