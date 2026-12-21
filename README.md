@@ -223,3 +223,8 @@ and set it as `model` in `ai-config.php` — see the notes in that file.
 - **Phone mode**: normal scrolling, swipeable menu with big tap targets,
   stacked cards, tables scroll sideways.
 - The timetable makes itself for any class that does not have one.
+
+
+## 🎬 Guide Video
+
+Watch the AI guide video explaining the aim of this website, its main features and how to use it: `Lumina-guide.mp4` (attached in the repository Releases / guide video file).
